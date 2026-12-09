@@ -63,8 +63,9 @@ please let me know by
 [opening an issue](https://codeberg.org/lan22h-experiments/lan-exp-journal/issues/new).
 
 You can contact me by
-1. Emailing lanhikarixx@gmail.com
-2. Reaching out in [libera](https://libera.chat/) IRC in the room `##deltatraced`.
+
+1. Email: mailto:lanhikarixx@gmail.com.
+2. Real-time Chat: [libera](https://libera.chat/) IRC in the room `##deltatraced`.
 
 If you believe this project brings value, you can support me financially by
 [buying me a coffee](https://buymeacoffee.com/lan22h).
