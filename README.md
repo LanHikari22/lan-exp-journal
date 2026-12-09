@@ -47,12 +47,19 @@ in this multi-project repository.
 
 All contributions are welcome! 
 
-If there is anything here you would like to be developed further into its own project, or if you have any requests, recommendations, or comments, please let me know by [opening an issue](https://github.com/LanHikari22/lan-exp-scripts/issues/new).
+If there is anything here you would like to be developed further into its own project, 
+or if you have any requests, recommendations, or comments, 
+please let me know by 
+[opening an issue](https://codeberg.org/lan22h-experiments/lan-exp-journal/issues/new).
 
-Please feel free to contact me by opening an issue ticket or emailing lanhikarixx@gmail.com if you want to chat.
+You can contact me by
+1. Emailing lanhikarixx@gmail.com
+2. Reaching out in [libera](https://libera.chat/) IRC in the room `##deltatraced`.
+
+If you believe this project brings value, you can support me financially by
+[buying me a coffee](https://buymeacoffee.com/lan22h).
 
 # License
 
-This work is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php) © 2026 Mohammed Alzakariya.
-
+This work is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php) © 2025-2026 Mohammed Alzakariya.
 
