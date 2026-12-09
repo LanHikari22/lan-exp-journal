@@ -43,6 +43,16 @@ Projects are orgnanized by year, week, and a 3-digit code: "{yy}wk{ww}-pr{NNN}".
 also the commit prefix to be used for them, so that their commit history can be tracked
 in this multi-project repository.
 
+# Tags
+
+Projects can have tags.
+
+Each project can have a TAGS.md file with one tag per line, each starting with a hash `#`.
+
+Any line that doesn't start with `#` is ignored.
+
+You can view the tags associated with the files using `tools/tags.sh`.
+
 # Contributing
 
 All contributions are welcome! 

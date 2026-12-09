@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to this project!
 
 If you have a feature request or encounter a problem, please 
-[open an issue](https://codeberg.org/TODO/TODO/issues/new)) first.
+[open an issue](https://codeberg.org/TODO/TODO/issues/new) first.
 
 Once the issue is created, you can open a pull request (PR) that references and resolves it.
 
