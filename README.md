@@ -51,7 +51,8 @@ Each project can have a TAGS.md file with one tag per line, each starting with a
 
 Any line that doesn't start with `#` is ignored.
 
-You can view the tags associated with the files using `tools/tags.sh`.
+You can view the tags associated with the files using `tools/tags.sh`. The latest result
+is in the file [latest-tags](https://codeberg.org/lan22h-experiments/cli-tools/src/branch/main/latest-tags).
 
 # Contributing
 
