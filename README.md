@@ -43,6 +43,8 @@ Projects are orgnanized by year, week, and a 3-digit code: "{yy}wk{ww}-pr{NNN}".
 also the commit prefix to be used for them, so that their commit history can be tracked
 in this multi-project repository.
 
+Project name can use dashes (-) or underscores (_). It can also include "y{yy}wk{ww}" as prefix.
+
 # Tags
 
 Projects can have tags.
